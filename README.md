@@ -36,4 +36,10 @@
 
   ---
 
+  ## 🐍 贡献贪吃蛇
+
+  ![GitHub contribution snake](github-user-contribution.svg)
+
+  *贡献图快照：2026-12-21*
+
   欢迎逛逛我的仓库 ✨
