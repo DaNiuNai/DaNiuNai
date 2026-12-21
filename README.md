@@ -10,16 +10,10 @@
 
   </div>
 
-  ## 🧰 项目中用到
-![Unreal Engine, C++, JavaScript, TypeScript, Rust](https://skillicons.dev/icons?i=unreal,cpp,js,ts,rust)
-
-
-  ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
-  ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-  ![Rust](https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black)
-
+  ## 🧰 项目与工具
+  
+  <img src="https://skillicons.dev/icons?i=unreal,unity,cpp,cs,py,js,ts,rust,powershell,html,css,react,electron,tauri,vite,tailwind,nodejs,npm,pnpm,jest,blender,vscode,git,github,githubactions,windows,apple,linux,md,svg&amp;perline=10" width="600" alt="项目技术与开发工具" />
+  
   ## 🚀 精选项目
 
   | 项目 | 简介 |
